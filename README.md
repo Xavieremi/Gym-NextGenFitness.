@@ -1,18 +1,61 @@
 # NextGen Fitness
 
-Proyecto académico del curso Herramientas de Desarrollo. El objetivo es construir una página para un gimnasio y documentar su desarrollo con Git, GitHub y herramientas de colaboración.
+Página de demostración académica para el curso Herramientas de Desarrollo. Permite explorar modalidades de entrenamiento, filtrar clases, comparar planes y gestionar reservas de práctica.
 
-## Alcance inicial
+## Abrir la página
 
-- Presentación del gimnasio y sus modalidades de entrenamiento.
-- Exploración de clases y planes de demostración.
-- Reservas de práctica y agenda personal.
-- Documentación y evidencias de los apartados 2.3 a 2.6 del Entregable II.
+Abre `dist/index.html` en un navegador moderno. No necesitas instalar dependencias.
 
-## Organización del trabajo
+Para trabajar con un servidor local, si tienes Python instalado, ejecuta desde la carpeta del proyecto:
 
-La rama `main` conserva la base del proyecto. Los avances se proponen desde ramas de trabajo mediante pull requests. Las revisiones, conflictos y versiones se registran con sus resultados y evidencias reales.
+```sh
+python -m http.server 4173 --directory dist
+```
 
-## Origen del proyecto
+Abre después `http://localhost:4173`.
 
-El desarrollo comienza en este repositorio nuevo, propiedad de `Xavieremi`, el 15 de octubre de 2026.
+## Obtener una copia con Git
+
+El nombre remoto termina en un punto. La carpeta local se indica expresamente sin ese punto para utilizarla en Windows.
+
+```sh
+git clone https://github.com/Xavieremi/Gym-NextGenFitness..git Gym-NextGenFitness
+cd Gym-NextGenFitness
+```
+
+La implementación inicial se propone en `feature/sitio-inicial`. Mientras su pull request esté abierto, consulta esa rama para ver la página y la guía completa.
+
+## Funciones de la demostración
+
+- Filtros de clases por modalidad y fecha, con recuperación cuando no hay coincidencias.
+- Reserva de una clase con nombre o alias y validación de campos.
+- Agenda con cancelación de reservas y prevención de duplicados.
+- Selección de un plan de práctica.
+- Conservación de la agenda y el plan en el navegador cuando permite almacenamiento local.
+- Diseño adaptable a computadora y celular y diálogos accesibles por teclado.
+
+Los horarios y planes son ilustrativos. Las reservas no se envían a un gimnasio ni generan cobros. La agenda no se sincroniza entre dispositivos. Las funciones de usuarios, pagos, administración y servicios compartidos quedan fuera de esta primera versión.
+
+## Archivos del proyecto
+
+```text
+dist/
+  index.html
+  styles.css
+  app.js
+  assets/
+docs/
+  GUIA_ENTREGABLE_II.md
+  ESTADO_ENTREGABLE.md
+  BITACORA.md
+  ACUERDOS.md
+  PRUEBAS.md
+  evidencias/
+CHANGELOG.md
+```
+
+## Documentación del curso
+
+Comienza con [la guía paso a paso](docs/GUIA_ENTREGABLE_II.md). Conserva capturas y enlaces de lo que realmente ejecutes. El [estado del entregable](docs/ESTADO_ENTREGABLE.md) diferencia las evidencias existentes de las prácticas pendientes.
+
+La implementación inicial y sus archivos de documentación fueron preparados con asistencia de Codex. La revisión humana y la ejecución de las prácticas del curso se registran por separado.
