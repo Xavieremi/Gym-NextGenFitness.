@@ -1,2 +1,1 @@
-
-Actividad: prueba de commit y push desde Git Bash.
+Actividad: cambio realizado desde GitHub para comprobar git pull.
