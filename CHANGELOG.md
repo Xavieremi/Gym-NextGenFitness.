@@ -1,14 +1,24 @@
 # Registro de cambios de NextGen Fitness
 
-## Sin publicar
+## [1.0.0] - 2026-10-15
 
-### Incorporado el 15 de octubre de 2026
+### Funcionalidades
 
-- Página académica adaptable con contenido ilustrativo del gimnasio.
+- Página académica adaptable a computadoras y celulares.
 - Catálogo de clases con filtros por modalidad y fecha.
-- Reservas de práctica, agenda, cancelación y selección de planes.
-- Validación del nombre o alias y prevención de reservas duplicadas.
-- Guía de los apartados 2.3 a 2.6 del Entregable II.
-- Bitácora, registro de acuerdos, estado de evidencias y resultados de pruebas.
+- Reservas de práctica y agenda.
+- Cancelación de reservas y selección de planes.
+- Validación del nombre y prevención de reservas duplicadas.
+- Conservación de reservas y plan en el navegador.
 
-La versión se etiquetará después de revisar e integrar el pull request inicial. Este registro no equivale a una release publicada.
+### Documentación
+
+- Guía del Entregable II.
+- Bitácora, registro de acuerdos y resultados de pruebas.
+- Registro de avance para practicar push y pull.
+
+### Alcance
+
+Esta versión es una demostración académica.
+Las reservas son de práctica y se almacenan en el navegador.
+La página no realiza cobros ni reservas comerciales.
