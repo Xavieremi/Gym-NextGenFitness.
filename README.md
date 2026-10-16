@@ -14,6 +14,21 @@ python -m http.server 4173 --directory dist
 
 Abre después `http://localhost:4173`.
 
+### Vista previa en Codex
+
+Si el visor abre únicamente el HTML y no carga los archivos vecinos, genera una
+vista previa que incluya los estilos, las fuentes, las imágenes y el JavaScript:
+
+```sh
+python3 scripts/build-preview.py
+```
+
+Abre `.sites-local/nextgen-preview.html` en el panel. Regenera ese archivo después
+de cambiar la página; los archivos que se editan están en `dist/`. La vista previa
+generada está excluida de Git y puede abrirse sin servidor ni acceso a la red.
+La conservación de reservas sigue dependiendo de que el visor permita
+almacenamiento local y la interacción requiere que permita ejecutar JavaScript.
+
 ## Obtener una copia con Git
 
 El nombre remoto termina en un punto. La carpeta local se indica expresamente sin ese punto para utilizarla en Windows.
